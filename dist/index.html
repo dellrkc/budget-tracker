@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Budget Tracker App</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+
+    <!-- 🌙 Dark Mode Button -->
+    <button onclick="toggleDarkMode()" class="toggle-btn">🌙</button>
+
+    <!-- 🏷️ Title -->
+    <h1>💰 Budget Tracker</h1>
+    <p class="subtitle">Track your income & expenses</p>
+
+    <!-- 🧾 Input Section -->
+    <div class="container">
+        <input type="text" id="desc" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+        <button onclick="addTransaction()">Add</button>
+    </div>
+
+    <!-- 💰 Balance -->
+    <h2 class="balance">Balance: $<span id="balance">0</span></h2>
+
+    <!-- 📊 Chart -->
+    <canvas id="chart" height="150"></canvas>
+
+    <!-- 📋 Transactions -->
+    <ul id="list"></ul>
+
+</div>
+    <script src='https://cdn.jsdelivr.net/npm/chart.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
